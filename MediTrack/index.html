@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediTrack - Health Reminder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>💊 MediTrack</h1>
+        <p>Smart Medicine & Health Reminder Portal</p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#medicine">Medicines</a>
+        <a href="#appointment">Appointments</a>
+        <a href="#health">Health Records</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container" id="home">
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome">
+
+            <h2 id="welcomeUser">Welcome to MediTrack!</h2>
+
+            <p id="currentDate"></p>
+
+            <p>Manage your health activities in one place.</p>
+
+        </section>
+
+
+        <!-- DASHBOARD CARDS -->
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Medicines</h3>
+                <h2 id="totalMedicines">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Appointments</h3>
+                <h2 id="totalAppointments">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Health Records</h3>
+                <h2 id="totalRecords">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- MEDICINE MANAGEMENT -->
+
+        <section class="section" id="medicine">
+
+            <h2>💊 Medicine Management</h2>
+
+            <input
+                type="text"
+                id="medicineName"
+                placeholder="Enter medicine name">
+
+            <input
+                type="time"
+                id="medicineTime">
+
+            <button onclick="addMedicine()">
+                Add Medicine
+            </button>
+
+            <h3>Medicine List</h3>
+
+            <ul id="medicineList"></ul>
+
+        </section>
+
+
+        <!-- APPOINTMENT MANAGEMENT -->
+
+        <section class="section" id="appointment">
+
+            <h2>📅 Appointment Management</h2>
+
+            <input
+                type="text"
+                id="appointmentName"
+                placeholder="Enter appointment details">
+
+            <input
+                type="date"
+                id="appointmentDate">
+
+            <button onclick="addAppointment()">
+                Add Appointment
+            </button>
+
+            <h3>Appointment List</h3>
+
+            <ul id="appointmentList"></ul>
+
+        </section>
+
+
+        <!-- HEALTH RECORD MANAGEMENT -->
+
+        <section class="section" id="health">
+
+            <h2>🏥 Health Records Management</h2>
+
+            <input
+                type="text"
+                id="recordName"
+                placeholder="Enter Record Name">
+
+            <input
+                type="date"
+                id="recordDate">
+
+            <textarea
+                id="recordDetails"
+                placeholder="Enter Health Record Details">
+            </textarea>
+
+            <button onclick="addHealthRecord()">
+                Add Health Record
+            </button>
+
+            <h3>Health Record List</h3>
+
+            <ul id="recordList"></ul>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 MediTrack | Smart Healthcare Portal</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
